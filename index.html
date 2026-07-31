@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Albatross Architecture | Lokesh Singh — Interior Architecture & Design</title>
+  <meta name="description" content="Albatross Architecture by Lokesh Singh — Award-winning interior architecture studio specializing in luxury residential, commercial, and hospitality design across India. Call +91 7300564949." />
+  <meta name="keywords" content="Albatross Architecture, Lokesh Singh, Interior Architect, Interior Designer, Luxury Interior Design India, 3D Visualization, Home Design" />
+  <meta property="og:title" content="Albatross Architecture | Lokesh Singh" />
+  <meta property="og:description" content="Creating extraordinary spaces through precision, materiality, and architectural vision." />
+  <meta property="og:image" content="assets/images/3d_living_room.png" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ─────────── NAVBAR ─────────── -->
+<header id="navbar">
+  <div class="container nav-inner">
+    <a class="nav-brand" onclick="navigate('home')" style="cursor:pointer;">
+      <div class="nav-logo-mark">A</div>
+      <div class="nav-brand-text">
+        <div class="nav-brand-name">Albatross</div>
+        <div class="nav-brand-sub">Architecture &amp; Interiors</div>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><button class="nav-link active" data-page="home" onclick="navigate('home')">Home</button></li>
+      <li><button class="nav-link" data-page="portfolio" onclick="navigate('portfolio')">Portfolio</button></li>
+      <li><button class="nav-link" data-page="about" onclick="navigate('about')">About</button></li>
+      <li><button class="nav-link" data-page="contact" onclick="navigate('contact')">Contact</button></li>
+    </ul>
+
+    <button class="btn btn-primary nav-cta" onclick="navigate('contact')">
+      Book Consultation
+    </button>
+    <div class="nav-toggle" id="nav-toggle" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════
+     HOME PAGE
+══════════════════════════════════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- Hero -->
+  <section class="hero" id="home-hero">
+    <div class="hero-bg">
+      <div class="hero-slide-bg active" style="background-image:url('assets/images/3d_living_room.png')"></div>
+      <div class="hero-slide-bg" style="background-image:url('assets/images/3d_bedroom.png')"></div>
+      <div class="hero-slide-bg" style="background-image:url('assets/images/3d_kitchen.png')"></div>
+      <div class="hero-slide-bg" style="background-image:url('assets/images/3d_bathroom.png')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <div class="hero-line"></div>
+          Albatross Architecture &bull; Est. 2015
+        </div>
+        <h1 class="hero-h1">
+          Designing Spaces,<br>
+          <em>Shaping Experiences.</em>
+        </h1>
+        <p class="hero-desc">
+          We craft extraordinary interiors where precision craftsmanship meets architectural vision — transforming raw spaces into timeless environments that resonate with how you live.
+        </p>
+        <div class="hero-ctas">
+          <button class="btn btn-primary" onclick="navigate('portfolio')">
+            Explore Portfolio &rarr;
+          </button>
+          <button class="btn btn-outline" onclick="navigate('contact')">
+            Start Your Project
+          </button>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <span class="stat-val">10+</span>
+            <div class="stat-key">Years Experience</div>
+          </div>
+          <div>
+            <span class="stat-val">120+</span>
+            <div class="stat-key">Projects Delivered</div>
+          </div>
+          <div>
+            <span class="stat-val">98%</span>
+            <div class="stat-key">Client Satisfaction</div>
+          </div>
+          <div>
+            <span class="stat-val">15+</span>
+            <div class="stat-key">Awards & Recognition</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-ind">
+      <div class="scroll-ind-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- Services Intro -->
+  <section class="services-intro">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">What We Do</div>
+        <h2 class="section-title">Architecture That Speaks<br>For Itself</h2>
+        <p class="section-desc">From concept to completion, we provide end-to-end interior architecture services — blending art, science, and spatial storytelling.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">🏠</div>
+          <div class="service-name">Residential Interiors</div>
+          <p class="service-desc">Bespoke living environments — from luxury apartments to palatial villas — designed around how you truly live.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon">🏨</div>
+          <div class="service-name">Hospitality Design</div>
+          <p class="service-desc">Hotels, restaurants, and lounges that create memorable guest journeys through atmosphere and materiality.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-icon">💼</div>
+          <div class="service-name">Commercial Spaces</div>
+          <p class="service-desc">Offices, showrooms, and retail environments that reflect brand identity while maximising performance.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-4">
+          <div class="service-icon">📐</div>
+          <div class="service-name">3D Visualization</div>
+          <p class="service-desc">Photorealistic renders and walkthroughs so you can experience your space before a single brick is laid.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section class="featured">
+    <div class="container">
+      <div class="section-header reveal" style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1rem;">
+        <div>
+          <div class="section-label">Selected Works</div>
+          <h2 class="section-title">Signature Projects</h2>
+        </div>
+        <button class="btn btn-outline" onclick="navigate('portfolio')">View All Projects &rarr;</button>
+      </div>
+
+      <div class="featured-grid">
+        <div class="feat-card feat-card-1 reveal" onclick="navigate('portfolio')">
+          <img src="assets/images/3d_living_room.png" alt="Luxury Living Room Design" />
+          <div class="feat-card-overlay">
+            <div class="feat-card-cat">Residential &bull; 2024</div>
+            <div class="feat-card-title">The Serenity Residence</div>
+            <div class="feat-card-loc">📍 Mumbai, Maharashtra</div>
+          </div>
+        </div>
+        <div class="feat-card feat-card-2 reveal reveal-delay-1" onclick="navigate('portfolio')">
+          <img src="assets/images/3d_bedroom.png" alt="Luxury Bedroom Design" />
+          <div class="feat-card-overlay">
+            <div class="feat-card-cat">Residential &bull; 2025</div>
+            <div class="feat-card-title">Dark Sanctuary Suite</div>
+            <div class="feat-card-loc">📍 Delhi, NCR</div>
+          </div>
+        </div>
+        <div class="feat-card feat-card-3 reveal reveal-delay-2" onclick="navigate('portfolio')">
+          <img src="assets/images/3d_kitchen.png" alt="Modern Kitchen Design" />
+          <div class="feat-card-overlay">
+            <div class="feat-card-cat">Residential &bull; 2025</div>
+            <div class="feat-card-title">Emerald Kitchen Studio</div>
+            <div class="feat-card-loc">📍 Bangalore</div>
+          </div>
+        </div>
+        <div class="feat-card feat-card-4 reveal reveal-delay-3" onclick="navigate('portfolio')">
+          <img src="assets/images/3d_bathroom.png" alt="Luxury Spa Bathroom" />
+          <div class="feat-card-overlay">
+            <div class="feat-card-cat">Wellness &bull; 2024</div>
+            <div class="feat-card-title">Calacatta Spa Retreat</div>
+            <div class="feat-card-loc">📍 Pune</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Before / After Transformation -->
+  <section class="ba-section">
+    <div class="container">
+      <div class="ba-layout">
+        <!-- Slider -->
+        <div>
+          <div class="ba-slider-wrap" id="home-ba-slider">
+            <!-- BEFORE — sits at back -->
+            <img src="assets/images/before_renovation.png" alt="Before Renovation" class="ba-img" />
+            <!-- AFTER — clips from left -->
+            <div class="ba-after-clip" id="ba-after-clip">
+              <img src="assets/images/after_renovation.png" alt="After Renovation" />
+            </div>
+            <!-- Labels -->
+            <span class="ba-label ba-label-before">Before</span>
+            <span class="ba-label ba-label-after">After</span>
+            <!-- Handle -->
+            <div class="ba-handle" id="ba-handle">
+              <div class="ba-handle-pill">⇄</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="reveal">
+          <div class="section-label">Transformation</div>
+          <h2 class="section-title">From Ordinary to<br>Extraordinary</h2>
+          <p class="section-desc">
+            Drag the slider to witness a complete spatial metamorphosis. A dated 1980s apartment was reimagined into a serene Japandi-inspired sanctuary — same walls, entirely different soul.
+          </p>
+          <ul style="margin:1.75rem 0; display:flex; flex-direction:column; gap:.85rem; list-style:none;">
+            <li style="display:flex; align-items:center; gap:.75rem; font-size:.88rem; color:var(--clr-muted);">
+              <span style="color:var(--clr-gold);font-size:1.1rem;">✓</span>
+              Complete structural wall removal & open plan redesign
+            </li>
+            <li style="display:flex; align-items:center; gap:.75rem; font-size:.88rem; color:var(--clr-muted);">
+              <span style="color:var(--clr-gold);font-size:1.1rem;">✓</span>
+              Micro-cement flooring & travertine feature wall installation
+            </li>
+            <li style="display:flex; align-items:center; gap:.75rem; font-size:.88rem; color:var(--clr-muted);">
+              <span style="color:var(--clr-gold);font-size:1.1rem;">✓</span>
+              Concealed ambient cove lighting & black-frame windows
+            </li>
+            <li style="display:flex; align-items:center; gap:.75rem; font-size:.88rem; color:var(--clr-muted);">
+              <span style="color:var(--clr-gold);font-size:1.1rem;">✓</span>
+              Custom bespoke modular furniture & curated styling
+            </li>
+          </ul>
+          <button class="btn btn-primary" onclick="navigate('portfolio')">See More Transformations &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design Process -->
+  <section class="process">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center; max-width:600px; margin-inline:auto;">
+        <div class="section-label" style="justify-content:center;">Our Process</div>
+        <h2 class="section-title">How We Bring Your<br>Vision to Life</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <div class="step-name">Discovery</div>
+          <p class="step-desc">We listen deeply to your lifestyle, preferences, and spatial aspirations through in-depth consultations.</p>
+        </div>
+        <div class="step reveal reveal-delay-1">
+          <div class="step-num">02</div>
+          <div class="step-name">Concept & 3D</div>
+          <p class="step-desc">We develop mood boards, spatial layouts, and photorealistic 3D renders before any work begins.</p>
+        </div>
+        <div class="step reveal reveal-delay-2">
+          <div class="step-num">03</div>
+          <div class="step-name">Material Curation</div>
+          <p class="step-desc">Handpick premium stones, woods, metals, and fabrics that define the tactile character of your space.</p>
+        </div>
+        <div class="step reveal reveal-delay-3">
+          <div class="step-num">04</div>
+          <div class="step-name">Execution</div>
+          <p class="step-desc">We oversee every stage of construction, joinery, and fit-out with meticulous on-site supervision.</p>
+        </div>
+        <div class="step reveal reveal-delay-4">
+          <div class="step-num">05</div>
+          <div class="step-name">Handover</div>
+          <p class="step-desc">White-glove styling, final photography, and a complete post-handover support period.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Client Words</div>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card reveal">
+          <div class="testi-quote">&ldquo;</div>
+          <p class="testi-text">Lokesh and the Albatross team completely transformed our apartment. They understood our vision better than we did. The 3D renders were so accurate — we knew exactly what to expect, and the final result exceeded every expectation.</p>
+          <div class="testi-author">Priya & Arjun Sharma</div>
+          <div class="testi-role">Residential Client, Mumbai</div>
+        </div>
+        <div class="testi-card reveal reveal-delay-1">
+          <div class="testi-quote">&ldquo;</div>
+          <p class="testi-text">Working with Albatross on our restaurant redesign was phenomenal. The attention to acoustic design, lighting atmosphere, and material quality created an ambience our guests constantly compliment. Truly world-class work.</p>
+          <div class="testi-author">Chef Rohit Malhotra</div>
+          <div class="testi-role">Owner, Ardor Restaurant, Delhi</div>
+        </div>
+        <div class="testi-card reveal reveal-delay-2">
+          <div class="testi-quote">&ldquo;</div>
+          <p class="testi-text">From concept to handover, the professionalism was exceptional. Our office now feels like a premium brand statement. Every client who walks in is immediately impressed. Albatross understood our corporate identity perfectly.</p>
+          <div class="testi-author">Vikram Bajaj</div>
+          <div class="testi-role">MD, Bajaj Enterprises, Pune</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section style="padding:5rem 0; background:linear-gradient(135deg,var(--clr-surface2) 0%,var(--clr-surface) 100%); border-top:1px solid var(--clr-border); border-bottom:1px solid var(--clr-border);">
+    <div class="container" style="text-align:center;">
+      <div class="reveal">
+        <div class="tag" style="margin:0 auto 1.5rem;">Limited Projects Available — 2025</div>
+        <h2 class="section-title" style="max-width:600px; margin:0 auto 1.25rem;">Ready to Transform<br>Your Space?</h2>
+        <p style="color:var(--clr-muted); margin-bottom:2rem; font-size:.95rem;">We take on a select number of projects each year to ensure every commission receives our full attention. Schedule a consultation today.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <button class="btn btn-primary" onclick="navigate('contact')">Book Free Consultation</button>
+          <a class="btn btn-outline" href="tel:+917300564949">📞 +91 7300564949</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-home -->
+
+
+<!-- ═══════════════════════════════════════
+     PORTFOLIO PAGE
+══════════════════════════════════════════ -->
+<div id="page-portfolio" class="page">
+
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('assets/images/3d_living_room.png');"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-content">
+      <div class="tag" style="margin-bottom:1rem;">Our Work</div>
+      <h1 class="page-title">Portfolio &<br>Case Studies</h1>
+    </div>
+  </section>
+
+  <section class="portfolio-section">
+    <div class="container">
+      <div class="portfolio-filters" id="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+        <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="3d-renders">3D Renders</button>
+      </div>
+
+      <div class="portfolio-masonry" id="portfolio-masonry">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Before/After in Portfolio Page -->
+  <section class="ba-section" style="background:var(--clr-bg);">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center; max-width:560px; margin-inline:auto; margin-bottom:3rem;">
+        <div class="section-label" style="justify-content:center;">Transformation Case Study</div>
+        <h2 class="section-title">The Complete Spatial Renovation</h2>
+        <p class="section-desc" style="margin-inline:auto;">Drag the divider to compare the original state and the final Albatross Architecture redesign.</p>
+      </div>
+      <div style="max-width:900px; margin:0 auto;">
+        <div class="ba-slider-wrap" id="portfolio-ba-slider">
+          <img src="assets/images/before_renovation.png" alt="Before" class="ba-img" />
+          <div class="ba-after-clip" id="portfolio-ba-clip">
+            <img src="assets/images/after_renovation.png" alt="After" />
+          </div>
+          <span class="ba-label ba-label-before">Before</span>
+          <span class="ba-label ba-label-after">After</span>
+          <div class="ba-handle" id="portfolio-ba-handle">
+            <div class="ba-handle-pill">⇄</div>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem; margin-top:2.5rem;">
+          <div style="background:var(--clr-surface);border:1px solid var(--clr-border);padding:1.5rem;border-radius:var(--clr-radius-md,10px);">
+            <div style="font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clr-muted);margin-bottom:.5rem;">Before</div>
+            <div style="font-family:var(--ff-serif);font-size:1.2rem;margin-bottom:.5rem;">1980s Dated Apartment</div>
+            <p style="font-size:.82rem;color:var(--clr-muted);line-height:1.65;">Low ceilings, worn carpet flooring, outdated fittings, poor natural light, cluttered layout.</p>
+          </div>
+          <div style="background:var(--clr-surface);border:1px solid var(--clr-gold-border);padding:1.5rem;border-radius:10px;">
+            <div style="font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clr-gold);margin-bottom:.5rem;">After</div>
+            <div style="font-family:var(--ff-serif);font-size:1.2rem;margin-bottom:.5rem;">Japandi Minimalist Sanctuary</div>
+            <p style="font-size:.82rem;color:var(--clr-muted);line-height:1.65;">Micro-cement floors, travertine accent wall, concealed cove lighting, black-frame windows, sculptural forms.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-portfolio -->
+
+
+<!-- ═══════════════════════════════════════
+     ABOUT PAGE
+══════════════════════════════════════════ -->
+<div id="page-about" class="page">
+
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('assets/images/3d_bathroom.png');"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-content">
+      <div class="tag" style="margin-bottom:1rem;">Our Studio</div>
+      <h1 class="page-title">About<br>Albatross</h1>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-photo-wrap reveal">
+          <div class="about-photo-frame">
+            <img src="assets/images/lokesh_singh.jpg" alt="Lokesh Singh — Principal Architect, Albatross Architecture" />
+          </div>
+          <div class="about-photo-badge">
+            <span class="about-badge-num">10+</span>
+            <span class="about-badge-txt">Years Experience</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="tag" style="margin-bottom:1.5rem;">Principal Architect</div>
+          <h2 class="about-name">Lokesh Singh</h2>
+          <div class="about-role">Principal Architect &amp; Founder, Albatross Architecture</div>
+          <div class="about-bio">
+            <p>
+              With over a decade of experience shaping interiors across India's most discerning residential, hospitality, and commercial projects, Lokesh Singh founded Albatross Architecture with a singular philosophy: <em>every space should tell a story as unique as the people who inhabit it.</em>
+            </p>
+            <p>
+              Trained in architecture and spatial design, Lokesh brings a rare blend of technical precision and artistic sensibility to each commission. His approach begins not with materials or furniture, but with understanding how clients move through and experience space — then designing backward from there.
+            </p>
+            <p>
+              Albatross Architecture has been recognised across India for its commitment to bespoke craftsmanship, sustainable material sourcing, and seamless project delivery. From intimate city apartments to sprawling estate renovations, no project is too considered for the studio's meticulous hand.
+            </p>
+          </div>
+
+          <div class="about-skills">
+            <span class="skill-pill">Luxury Residential</span>
+            <span class="skill-pill">3D Visualization</span>
+            <span class="skill-pill">Hospitality Design</span>
+            <span class="skill-pill">Spatial Planning</span>
+            <span class="skill-pill">Material Curation</span>
+            <span class="skill-pill">Lighting Design</span>
+            <span class="skill-pill">Custom Joinery</span>
+            <span class="skill-pill">Project Management</span>
+          </div>
+
+          <div class="about-contact-row">
+            <div class="about-contact-item">
+              <div class="about-contact-icon">📞</div>
+              <div>
+                <div class="about-contact-key">Phone</div>
+                <a href="tel:+917300564949" class="about-contact-val">+91 7300564949</a>
+              </div>
+            </div>
+            <div class="about-contact-item">
+              <div class="about-contact-icon">✉️</div>
+              <div>
+                <div class="about-contact-key">Email</div>
+                <a href="mailto:lokesh@albatrossarchitecture.in" class="about-contact-val">lokesh@albatrossarchitecture.in</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D Renders Showcase -->
+  <section class="renders">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">3D Visualization</div>
+        <h2 class="section-title">Photorealistic Renders<br>by Albatross</h2>
+        <p class="section-desc">Before a project breaks ground, we deliver stunning 3D visualizations so clients can experience and refine every detail of their future space.</p>
+      </div>
+      <div class="renders-grid">
+        <div class="render-card reveal">
+          <img src="assets/images/3d_living_room.png" alt="3D Render — Living Room" />
+          <span class="render-card-label">3D Render · Living Room</span>
+        </div>
+        <div class="render-card reveal reveal-delay-1">
+          <img src="assets/images/3d_bedroom.png" alt="3D Render — Master Bedroom" />
+          <span class="render-card-label">3D Render · Master Bedroom</span>
+        </div>
+        <div class="render-card reveal reveal-delay-2">
+          <img src="assets/images/3d_kitchen.png" alt="3D Render — Kitchen" />
+          <span class="render-card-label">3D Render · Modular Kitchen</span>
+        </div>
+        <div class="render-card reveal reveal-delay-3">
+          <img src="assets/images/3d_bathroom.png" alt="3D Render — Spa Bathroom" />
+          <span class="render-card-label">3D Render · Master Bathroom</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Awards -->
+  <section class="awards">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Recognition</div>
+        <h2 class="section-title">Awards &amp; Credentials</h2>
+      </div>
+      <div class="awards-grid">
+        <div class="award-card reveal">
+          <div class="award-yr">2025</div>
+          <div class="award-name">Best Luxury Residential Interior</div>
+          <div class="award-org">India Interior Design Awards, Mumbai Chapter</div>
+        </div>
+        <div class="award-card reveal reveal-delay-1">
+          <div class="award-yr">2024</div>
+          <div class="award-name">Excellence in Hospitality Design</div>
+          <div class="award-org">FOAID — Festival of Architecture & Interior Designing</div>
+        </div>
+        <div class="award-card reveal reveal-delay-2">
+          <div class="award-yr">2024</div>
+          <div class="award-name">Top 50 Interior Architects India</div>
+          <div class="award-org">Architectural Digest India</div>
+        </div>
+        <div class="award-card reveal reveal-delay-3">
+          <div class="award-yr">2023</div>
+          <div class="award-name">Innovation in Spatial Design</div>
+          <div class="award-org">Design Indaba — South Asia Edition</div>
+        </div>
+        <div class="award-card reveal">
+          <div class="award-yr">2022</div>
+          <div class="award-name">Best 3D Visualization Studio</div>
+          <div class="award-org">CII Vizag Design Summit</div>
+        </div>
+        <div class="award-card reveal reveal-delay-1">
+          <div class="award-yr">2021</div>
+          <div class="award-name">Sustainable Interior Design Award</div>
+          <div class="award-org">Green Building Council India</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-about -->
+
+
+<!-- ═══════════════════════════════════════
+     CONTACT PAGE
+══════════════════════════════════════════ -->
+<div id="page-contact" class="page">
+
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('assets/images/3d_kitchen.png');"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-content">
+      <div class="tag" style="margin-bottom:1rem;">Let's Connect</div>
+      <h1 class="page-title">Start Your<br>Project</h1>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Info -->
+        <div class="reveal">
+          <h2 class="contact-info-title">Let's Create Something Extraordinary Together</h2>
+          <p class="contact-info-text">
+            Whether you're planning a full home renovation, a hospitality project, or simply need 3D visualization for your ideas — we'd love to hear from you. We offer a free 30-minute discovery consultation for all new projects.
+          </p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">📞</div>
+              <div>
+                <div class="contact-item-label">Phone / WhatsApp</div>
+                <a href="tel:+917300564949" class="contact-item-val">+91 7300564949</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">✉️</div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <a href="mailto:lokesh@albatrossarchitecture.in" class="contact-item-val">lokesh@albatrossarchitecture.in</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div>
+                <div class="contact-item-label">Studio</div>
+                <div class="contact-item-val">Albatross Architecture, India</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">🕐</div>
+              <div>
+                <div class="contact-item-label">Studio Hours</div>
+                <div class="contact-item-val">Mon–Sat &bull; 10am – 7pm IST</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:2.5rem; background:var(--clr-surface); border:1px solid var(--clr-gold-border); border-radius:var(--radius-md); padding:1.5rem;">
+            <div style="font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--clr-gold);margin-bottom:.75rem;">Quick Contact</div>
+            <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+              <a href="tel:+917300564949" class="btn btn-primary">Call Now</a>
+              <a href="https://wa.me/917300564949" target="_blank" class="btn btn-outline">WhatsApp Us</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="reveal reveal-delay-1">
+          <form id="contact-form" class="contact-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label class="form-label" for="f-name">Your Name *</label>
+                <input type="text" id="f-name" class="form-input" placeholder="Rahul Sharma" required />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="f-phone">Phone Number *</label>
+                <input type="tel" id="f-phone" class="form-input" placeholder="+91 98XXX XXXXX" required />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="f-email">Email Address *</label>
+              <input type="email" id="f-email" class="form-input" placeholder="rahul@example.com" required />
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="f-project">Project Type *</label>
+              <select id="f-project" class="form-select" required>
+                <option value="" disabled selected>Select a project type</option>
+                <option>Luxury Residential — Apartment</option>
+                <option>Luxury Residential — Villa / Bungalow</option>
+                <option>Hospitality — Restaurant / Café</option>
+                <option>Hospitality — Hotel / Boutique Hotel</option>
+                <option>Commercial — Office / Showroom</option>
+                <option>3D Visualization Only</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label class="form-label" for="f-city">Project City</label>
+                <input type="text" id="f-city" class="form-input" placeholder="Mumbai, Delhi, etc." />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="f-budget">Approx. Budget Range</label>
+                <select id="f-budget" class="form-select">
+                  <option value="" disabled selected>Select range</option>
+                  <option>Under ₹10 Lakhs</option>
+                  <option>₹10 – ₹25 Lakhs</option>
+                  <option>₹25 – ₹50 Lakhs</option>
+                  <option>₹50 Lakhs – ₹1 Crore</option>
+                  <option>₹1 Crore+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="f-message">Project Brief</label>
+              <textarea id="f-message" class="form-textarea" placeholder="Tell us about your space, requirements, desired aesthetic, and timeline..." rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;" id="contact-submit-btn">
+              Send Project Brief &rarr;
+            </button>
+          </form>
+
+          <div id="form-success" class="form-success-msg">
+            <div class="form-success-icon">✓</div>
+            <h3 style="font-family:var(--ff-serif);font-size:1.8rem;margin-bottom:.75rem;">Thank You!</h3>
+            <p style="color:var(--clr-muted);font-size:.92rem;">Your project brief has been submitted successfully. Lokesh Singh will personally review your requirements and reach out within 24 hours to schedule your complimentary discovery call.</p>
+            <a href="tel:+917300564949" class="btn btn-primary" style="margin-top:1.5rem;display:inline-flex;">Call Directly: +91 7300564949</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-contact -->
+
+
+<!-- ─────────── FOOTER ─────────── -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-main">
+      <div>
+        <div class="footer-brand-name">Albatross Architecture</div>
+        <div class="footer-brand-sub">Interior Architecture &amp; Design</div>
+        <p class="footer-brand-desc">Creating extraordinary spaces through precision, materiality, and architectural vision. India's trusted studio for luxury interiors.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><button class="footer-link" onclick="navigate('home')">Home</button></li>
+          <li><button class="footer-link" onclick="navigate('portfolio')">Portfolio</button></li>
+          <li><button class="footer-link" onclick="navigate('about')">About Lokesh</button></li>
+          <li><button class="footer-link" onclick="navigate('contact')">Contact</button></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><span class="footer-link">Luxury Residential</span></li>
+          <li><span class="footer-link">Hospitality Design</span></li>
+          <li><span class="footer-link">Commercial Spaces</span></li>
+          <li><span class="footer-link">3D Visualization</span></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="tel:+917300564949" class="footer-link">+91 7300564949</a></li>
+          <li><a href="mailto:lokesh@albatrossarchitecture.in" class="footer-link">lokesh@albatrossarchitecture.in</a></li>
+          <li><span class="footer-link">Mon–Sat &bull; 10am–7pm</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">&copy; 2025 Albatross Architecture. All Rights Reserved. Lokesh Singh.</div>
+      <div class="footer-made">Designed with ♥ for extraordinary spaces</div>
+    </div>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div class="modal-backdrop" id="project-modal">
+  <div class="modal-box" id="modal-content">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <!-- injected by JS -->
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
